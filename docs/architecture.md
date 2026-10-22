@@ -26,7 +26,7 @@ mobilynx-landing/
    │  ├─ SolutionsSection.vue  ← "We sell traffic" (tilt)
    │  ├─ TrafficSources.vue    ← POP / PUSH / IN-APP cards (tilt)
    │  ├─ TargetingSection.vue  ← "Traffic you can trust" + features + top geos
-   │  └─ ContactUs.vue         ← form → mailto: sales@mobilynx.io
+   │  └─ ContactUs.vue         ← form → mailto: hanna@mobilynx.io
    ├─ content/privacy.js       ← the live privacy policy, word for word
    ├─ assets/site/             ← the live site's icons and flag strip
    └─ views/

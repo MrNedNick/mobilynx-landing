@@ -78,7 +78,7 @@ describe('home page content', () => {
 
   it('ends with the live footer', async () => {
     const footer = await render(FooterSection)
-    expect(footer.text()).toContain('© 2026 Mobilynx. All rights reserved.')
+    expect(footer.text()).toContain('2021 Mobilynx © All rights reserved')
     expect(footer.find('a[href="/privacy"]').text()).toBe('Privacy policy')
   })
 
@@ -106,9 +106,9 @@ describe('privacy policy and contact', () => {
     expect(text).toContain('Changes to this Privacy Policy')
   })
 
-  it('hands the message to the email app, addressed to sales', () => {
-    const link = mailtoLink('sales@mobilynx.io', { name: 'Ann', email: 'ann@example.com', message: 'Hi' })
-    expect(link.startsWith('mailto:sales@mobilynx.io?')).toBe(true)
+  it('hands the message to the email app, addressed to the live inbox', () => {
+    const link = mailtoLink('hanna@mobilynx.io', { name: 'Ann', email: 'ann@example.com', message: 'Hi' })
+    expect(link.startsWith('mailto:hanna@mobilynx.io?')).toBe(true)
     const body = decodeURIComponent(link.split('body=')[1])
     expect(body).toBe('Hi\n\nAnn · ann@example.com')
     expect(decodeURIComponent(link.split('subject=')[1].split('&')[0])).toBe('Message from Ann')

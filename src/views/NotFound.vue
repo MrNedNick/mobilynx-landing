@@ -15,7 +15,7 @@
             <path d="M3 8h10M9 4l4 4-4 4" stroke="#04190F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </router-link>
-        <a href="mailto:sales@mobilynx.io" class="btn-secondary">sales@mobilynx.io</a>
+        <a href="mailto:hanna@mobilynx.io" class="btn-secondary">hanna@mobilynx.io</a>
       </div>
     </div>
   </main>

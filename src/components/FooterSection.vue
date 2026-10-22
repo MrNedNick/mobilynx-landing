@@ -5,7 +5,7 @@
         <img :src="logoMark" alt="" class="logo-icon" width="32" height="32">
         <span class="gradient-text">Mobilynx</span>
       </router-link>
-      <span class="footer-copy">© 2026 Mobilynx. All rights reserved.</span>
+      <span class="footer-copy">2021 Mobilynx © All rights reserved</span>
       <router-link to="/privacy" class="footer-link">Privacy policy</router-link>
     </div>
   </footer>

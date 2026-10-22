@@ -1,6 +1,6 @@
 # Decision log
 
-Why things are the way they are. Newest at top. Keep entries short: **decision → reason**. When you make a non-obvious call in a future session, add it here.
+Why things are the way they are. Newest at top. Keep entries short: **decision → reason**. Add an entry for every non-obvious call.
 
 ---
 
@@ -13,16 +13,6 @@ Why things are the way they are. Newest at top. Keep entries short: **decision �
   - **Accent yellow `#FFD23F`** is reserved for the strongest CTA (hero "Start Scaling" = `.btn-accent`); brand green stays dominant.
   - **Fonts:** added Sora (display/headings) alongside Inter (body) — oxfeeds uses Inter only.
   - **Footer year hardcoded `© 2026`** (not dynamic) per the fixed requirement.
-  - **Preview gotcha:** the preview tool reads `.claude/launch.json` from the **project root** (`AIProjects/.claude/launch.json`), not the per-project one. A leftover `npx serve` on :5180 shadowed Vite (served raw `.vue`, blank page). Fixed the root config to `npm run dev` and killed the stale serve. See `dev-server` skill.
-
-### 2026-06-14 · Internal docs + skills modeled on VibeOS
-- **Decision:** Add `CLAUDE.md` + `docs/` + `.claude/skills/` instead of UI docs.
-- **Reason:** User wants every future chat to pick up context, roadmap, and tasks without re-explaining. Mirrors the VibeOS project's structure (sprint roadmap + CLAUDE.md entry point), lighter detail.
-
-### 2026-06-14 · GitHub push via inline token, not `gh auth login`
-- **Decision:** Created the repo and pushed by passing the user's PAT inline (`GH_TOKEN=… gh repo create`, token in remote URL for one push), then scrubbed the token from the remote with `git remote set-url`.
-- **Reason:** `gh` is **not** authenticated in this sandbox (`~/.config/gh/` doesn't exist; `HOME=/Users/test`). The user's browser/website login does not authenticate the CLI. A token was the fastest reliable path.
-- **Follow-up:** User instructed to revoke the token afterward. Never persist tokens in files or committed config. See the `deploy` skill.
 
 ### 2026-06-13 · Repo: public, name `mobilynx-landing`, account MrNedNick
 - **Decision:** `https://github.com/MrNedNick/mobilynx-landing`, branch `main`.
@@ -34,7 +24,7 @@ Why things are the way they are. Newest at top. Keep entries short: **decision �
 
 ### 2026-06-13 · Serve with `npx serve`, not `python3 http.server`
 - **Decision:** Local dev = `npx -y serve -l 5180 .` (port 5180).
-- **Reason:** Sandbox blocks `python3 -m http.server` (PermissionError). The stale `.claude/launch.json` inside this folder still has the broken python config; the working one is the `mobilynx` entry in the **project-root** `.claude/launch.json`.
+- **Reason:** `python3 -m http.server` failed with a PermissionError in the local setup.
 
 ### 2026-06-13 · Stats cut to realistic numbers
 - **Decision:** 20M+ daily impressions (was 2B+), 20+ GEOs (was 195+).
@@ -51,6 +41,11 @@ Why things are the way they are. Newest at top. Keep entries short: **decision �
 ### 2026-06-13 · Email + footer
 - **Decision:** `sales@mobilynx.io` everywhere; footer `© 2026 Mobilynx. All rights reserved.`
 - **Reason:** Direct user requirements.
+
+### 2026-10-22 · Email and footer as on the live site
+- **Decision:** `hanna@mobilynx.io` everywhere (app-owner line, form, 404); footer `2021 Mobilynx © All rights reserved`, exactly as on https://mobilynx.io/.
+- **Reason:** Owner's instruction — keep what the live site has.
+- **Supersedes:** "Email + footer" (2026-06-13) and the kept `sales@` / `© 2026` in the 2026-09-26 entry.
 
 ### 2026-09-26 · Content comes from the live site only
 - **Decision:** Every section now carries the copy of https://mobilynx.io/ word for word: hero, "We sell traffic", traffic sources, top geos, "Traffic you can trust" with its four features, the contact block and the privacy policy. Removed what the live site does not have: the stats row (20M+, 20+ GEOs, 99%, 24/7), the VPN and e-commerce verticals, the marquee, the pricing section and its picker, the "why us" figures, the "what to expect" promises, the terms/cookies/GDPR pages and the cookie banner. The icons and flag strip are the live site's files.

@@ -18,7 +18,7 @@
             </div>
             <p class="info-text">
               If you are an app owner and looking for traffic, please contact us at
-              <a :href="`mailto:${APP_OWNERS}`">{{ APP_OWNERS }}</a>
+              <a :href="`mailto:${EMAIL}`">{{ EMAIL }}</a>
             </p>
           </div>
         </div>
@@ -62,15 +62,13 @@
 import { ref } from 'vue'
 import { mailtoLink } from '../lib/contact'
 
-// The live site sends app owners to hanna@; general enquiries go to sales@,
-// the address the site owner chose for this landing.
-const APP_OWNERS = 'hanna@mobilynx.io'
-const EMAIL = 'sales@mobilynx.io'
+// The live site's only address, used for the app-owner line and the form.
+const EMAIL = 'hanna@mobilynx.io'
 const form = ref({ name: '', email: '', message: '' })
 const opened = ref(false)
 
 // The site has no backend: the message is handed to the visitor's email app,
-// addressed to the sales inbox.
+// addressed to the live site's inbox.
 const handleSubmit = () => {
   window.location.href = mailtoLink(EMAIL, form.value)
   opened.value = true
