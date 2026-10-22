@@ -13,7 +13,7 @@ verticals, offers or pages that the live site does not have. `src/__tests__/cont
 | Top traffic geos | United States, United Kingdom, Canada, Australia, Japan, India, Qatar, Saudi Arabia, United Arab Emirates, France, Germany (the live flag strip) |
 | Traffic you can trust | the live paragraph, then Advanced targeting, Optimization, Support & feedback, Pricing models (CPA, CPI, CPL and CPS) |
 | Any questions? | "We are ready to answer!", form with Name, Email, Message and "Write to us"; "If you are an app owner and looking for traffic, please contact us at hanna@mobilynx.io" |
-| Footer | 2021 Mobilynx © All rights reserved · Privacy policy |
+| Footer | <current year> Mobilynx © All rights reserved · Privacy policy |
 
 Icons and the flag strip are the live site's own files, in `src/assets/site/`.
 

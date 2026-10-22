@@ -42,6 +42,10 @@ Why things are the way they are. Newest at top. Keep entries short: **decision �
 - **Decision:** `sales@mobilynx.io` everywhere; footer `© 2026 Mobilynx. All rights reserved.`
 - **Reason:** Direct user requirements.
 
+### 2026-10-22 · Footer shows the current year
+- **Decision:** the footer year is `new Date().getFullYear()`; wording stays as on the live site.
+- **Reason:** Owner's instruction — the year must be current.
+
 ### 2026-10-22 · Email and footer as on the live site
 - **Decision:** `hanna@mobilynx.io` everywhere (app-owner line, form, 404); footer `2021 Mobilynx © All rights reserved`, exactly as on https://mobilynx.io/.
 - **Reason:** Owner's instruction — keep what the live site has.

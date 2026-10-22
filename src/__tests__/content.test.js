@@ -78,7 +78,7 @@ describe('home page content', () => {
 
   it('ends with the live footer', async () => {
     const footer = await render(FooterSection)
-    expect(footer.text()).toContain('2021 Mobilynx © All rights reserved')
+    expect(footer.text()).toContain(`${new Date().getFullYear()} Mobilynx © All rights reserved`)
     expect(footer.find('a[href="/privacy"]').text()).toBe('Privacy policy')
   })
 
