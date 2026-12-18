@@ -66,6 +66,7 @@ defineProps({
 }
 .legal-body-wrap {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   max-width: 880px;
   padding-top: 64px;
   padding-bottom: 96px;
@@ -74,6 +75,7 @@ defineProps({
 
 .legal-content {
   padding: 48px;
+  overflow-wrap: anywhere;
 }
 
 @media (max-width: 900px) {

@@ -51,3 +51,5 @@
 - **2026-06-14** — Repo created + pushed; project docs added.
 - **2026-06-14** — **P3: full Vue 3 + Vite rebuild** mirroring `oxfeeds-landing`. Green theme (no jungle), 7 home sections, 4 legal pages + 404 + GDPR banner, composables reused, GitHub Pages workflow. Build clean, verified on :5180.
 - **2026-08-29** — Interactive pricing picker in `PricingModels.vue`: pick a vertical + goal, get a recommended model (CPA/CPI/CPL/CPS) with an explanation and the matching card highlighted, then a CTA hands the pick to `ContactUs.vue` (shared `useLeadSelection` composable) which pre-fills the vertical select and message. Keyboard-operable (native buttons, `aria-pressed`), no horizontal overflow at 360px. Build clean.
+- **2026-12-18** — Updated Vue to 3.5.43 and source-map-js to 1.3.0. Production dependency audit is clean.
+- **2026-12-18** — Fixed horizontal overflow on the privacy page at mobile widths by constraining the legal content grid and wrapping long strings.

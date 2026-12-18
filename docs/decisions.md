@@ -56,3 +56,11 @@ Why things are the way they are. Newest at top. Keep entries short: **decision �
 - **Kept from earlier decisions:** the form and 404 use `sales@mobilynx.io`, the footer reads `© 2026 Mobilynx. All rights reserved.`; the live site's `hanna@mobilynx.io` stays in its app-owner sentence.
 - **Reason:** Owner's instruction — the landing must present the real business, with nothing invented.
 - **Supersedes:** "Stats cut to realistic numbers" (2026-06-13) — there are no stats on the live site.
+
+### 2026-12-18 · Dependency maintenance
+- **Decision:** Update Vue and its related packages together to 3.5.43, and source-map-js to 1.3.0.
+- **Reason:** The patched releases resolve the production dependency audit findings while retaining the Vue 3 and Vite 5 stack.
+
+### 2026-12-18 · Responsive legal content
+- **Decision:** Allow the legal content grid to shrink and wrap long strings within the page.
+- **Reason:** A long string in the privacy policy expanded the grid beyond a 360px viewport.
